@@ -121,3 +121,15 @@ cd SwiftNet-v0.2.0-linux-x64
 ## 📄 许可协议
 
 SwiftNet 迅维为闭源商业软件，本仓库仅用于二进制安装包发布、文档展示与社区问题反馈。详情请参阅 [LICENSE](./LICENSE)。
+
+---
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#JonsonKwok/SwiftNet&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date" />
+ </picture>
+</a>

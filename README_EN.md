@@ -69,3 +69,15 @@ Explore a live read-only instance with continuously replayed sanitized data (no 
 - Feature requests, bug reports, and new vendor/model SNMP adaptation requests are welcome in [Issues](../../issues).
 - Perpetual offline licensing details: [https://swiftnet.gsytld.com/buy.html](https://swiftnet.gsytld.com/buy.html)
 - See [LICENSE](./LICENSE) for proprietary software licensing terms.
+
+---
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#JonsonKwok/SwiftNet&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=JonsonKwok/SwiftNet&type=Date" />
+ </picture>
+</a>
